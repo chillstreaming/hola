@@ -1,0 +1,54 @@
+{
+  "id": "https://chillstreaming.blogspot.com/",
+  "name": "Chill Streaming",
+  "short_name": "Chill",
+  "description": "Cuentas streaming legales y combos — Chill Streaming",
+  "start_url": "https://chillstreaming.blogspot.com/?utm_source=homescreen&view=app",
+  "scope": "https://chillstreaming.blogspot.com/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#148578",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/pw/AP1GczPH_qguS_SjqL88wyK063_VPtUeGhgnzwgeEICp1ckVbVMjBK86zA0jR3rDPOyZLcXOG7L5DiUbhCrbTFnGAUnsrLJo_9r6GLUAvNG28WurKB2wAxUenCy8Z5WJf1fiHQ8L_vo5TIgPJHEmKnM90zne=w192-h192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/pw/AP1GczPH_qguS_SjqL88wyK063_VPtUeGhgnzwgeEICp1ckVbVMjBK86zA0jR3rDPOyZLcXOG7L5DiUbhCrbTFnGAUnsrLJo_9r6GLUAvNG28WurKB2wAxUenCy8Z5WJf1fiHQ8L_vo5TIgPJHEmKnM90zne=w512-h512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Soporte (WhatsApp)",
+      "short_name": "Soporte",
+      "description": "Abrir chat de soporte",
+      "url": "https://api.whatsapp.com/send?phone=51944109100&text=Estoy%20teniendo%20problemas%20con%20el%20servicio",
+      "icons": [
+        {
+          "src": "https://lh3.googleusercontent.com/pw/AP1GczPH_qguS_SjqL88wyK063_VPtUeGhgnzwgeEICp1ckVbVMjBK86zA0jR3rDPOyZLcXOG7L5DiUbhCrbTFnGAUnsrLJo_9r6GLUAvNG28WurKB2wAxUenCy8Z5WJf1fiHQ8L_vo5TIgPJHEmKnM90zne=w96-h96",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Inicio",
+      "short_name": "Inicio",
+      "description": "Ir a la página principal",
+      "url": "https://chillstreaming.blogspot.com/",
+      "icons": [
+        {
+          "src": "https://lh3.googleusercontent.com/pw/AP1GczPH_qguS_SjqL88wyK063_VPtUeGhgnzwgeEICp1ckVbVMjBK86zA0jR3rDPOyZLcXOG7L5DiUbhCrbTFnGAUnsrLJo_9r6GLUAvNG28WurKB2wAxUenCy8Z5WJf1fiHQ8L_vo5TIgPJHEmKnM90zne=w96-h96",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
